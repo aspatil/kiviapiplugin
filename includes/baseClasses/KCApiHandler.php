@@ -1,0 +1,31 @@
+<?php
+
+namespace Includes\baseClasses;
+
+
+class KCApiHandler extends KCBase {
+
+	public static $api_instance=[];
+
+	public function init() {
+		$api_folder_path = $this->plugin_path . 'includes/controllers/api/';
+		$dir = scandir($api_folder_path);
+
+		if (count($dir)) {
+			foreach ($dir as $controller_name) {
+				if ($controller_name !== "." && $controller_name !== "..") {
+					$controller_name = explode( ".", $controller_name)[0];
+					if( $controller_name != '' ) {
+						$this->call($controller_name);
+					}
+				}
+			}
+		}
+	}
+
+	public function call($controllerName) {
+		$controller = 'Includes\\controllers\\api\\' . $controllerName;
+		self::$api_instance[$controllerName]=(new $controller);;
+	}
+
+}

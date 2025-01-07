@@ -1,0 +1,500 @@
+# Copyright (C) 2023 Iqonic
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: kivicare-api 3.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kivicare-api\n"
+"Last-Translator: \n"
+"Language-Team: Hindi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-12-26T12:31:20+00:00\n"
+"PO-Revision-Date: 2024-01-16 12:21+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: kivicare-api\n"
+"Language: hi_IN\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.6.6; wp-6.4.2"
+
+#. Plugin Name of the plugin
+#. Plugin URI of the plugin
+msgid "kivicare-api"
+msgstr "किविकेयर-एपीआई"
+
+#. Description of the plugin
+msgid "Kivicare api mobile plugin"
+msgstr "किविकेयर एपीआई मोबाइल प्लगइन"
+
+#. Author of the plugin
+msgid "Iqonic"
+msgstr "इकोनिक"
+
+#. Author URI of the plugin
+msgid "https://iqonic.design"
+msgstr "https://iqonic.design"
+
+#: includes/baseClasses/KCAppModel.php:57
+msgid "Values for IN query must be an array."
+msgstr "IN क्वेरी के लिए मान एक सरणी होना चाहिए।"
+
+#: includes/baseClasses/KCBase.php:193
+#: includes/controllers/api/KCPatientReportController.php:232
+#: includes/controllers/api/KCReviewController.php:233
+#: includes/controllers/api/KCTaxController.php:91
+msgid "Sorry, you are not allowed to make requests."
+msgstr "क्षमा करें, आपको अनुरोध करने की अनुमति नहीं है।"
+
+#: includes/baseClasses/KCBase.php:224
+msgid "User Authenticate"
+msgstr "उपयोगकर्ता प्रमाणित करें"
+
+#: includes/baseClasses/KCBase.php:230
+msgid "Authorization failed"
+msgstr "प्रमाणीकरण विफल"
+
+#: includes/baseClasses/KCNotification.php:96
+#: includes/baseClasses/KCNotification.php:100
+msgid "Your Appointment Booked"
+msgstr "आपका अपॉइंटमेंट बुक हो गया"
+
+#: includes/baseClasses/KCNotification.php:97
+msgid "Your appointment has been scheduled with doctor: %s"
+msgstr "आपकी नियुक्ति डॉक्टर के साथ निर्धारित की गई है: %s"
+
+#: includes/baseClasses/KCNotification.php:101
+msgid "Your appointment has been scheduled with patient: %s"
+msgstr "आपकी नियुक्ति रोगी के साथ निर्धारित की गई है: %s"
+
+#: includes/baseClasses/KCNotification.php:116
+msgid "Your Appointment Has Been Cancelled"
+msgstr "आपकी नियुक्ति रद्द कर दी गई है"
+
+#: includes/baseClasses/KCNotification.php:117
+msgid "Your appointment has been Cancelled with patient: %s and doctor: %s"
+msgstr "मरीज: %s और डॉक्टर: %s के साथ आपकी नियुक्ति रद्द कर दी गई है"
+
+#: includes/baseClasses/KCNotification.php:120
+msgid "Patient Check In to Clinic"
+msgstr "क्लिनिक में मरीज़ की जाँच"
+
+#: includes/baseClasses/KCNotification.php:121
+msgid "Patient %s Check In to Clinic %s"
+msgstr "रोगी %s क्लिनिक %s में चेक इन करें"
+
+#: includes/baseClasses/KCNotification.php:124
+msgid "Patient Check Out to Clinic"
+msgstr "क्लिनिक में मरीज़ की जाँच"
+
+#: includes/baseClasses/KCNotification.php:125
+msgid "Patient %s Check Out to Clinic %s"
+msgstr "रोगी %s क्लिनिक %s पर चेक आउट करें"
+
+#: includes/controllers/api/KCAppointmentController.php:74
+msgid "Payment Status"
+msgstr "भुगतान की स्थिति"
+
+#: includes/controllers/api/KCAppointmentController.php:80
+msgid "Appointment ID"
+msgstr "अपॉइंटमेंट आईडी"
+
+#: includes/controllers/api/KCAppointmentController.php:118
+msgid "Payment Successfull"
+msgstr "भुगतान सफल"
+
+#: includes/controllers/api/KCAppointmentController.php:124
+#: includes/controllers/api/KCKiviController.php:741
+#: includes/controllers/api/KCPatientReportController.php:174
+#: includes/controllers/api/KCReviewController.php:149
+#: includes/controllers/api/KCReviewController.php:171
+#: includes/controllers/api/KCReviewController.php:194
+msgid "Something Went Wrong"
+msgstr "कुछ गलत हो गया"
+
+#: includes/controllers/api/KCAppointmentController.php:229
+msgid "Appointment status has been updated successfully"
+msgstr "नियुक्ति स्थिति सफलतापूर्वक अद्यतन कर दी गई है"
+
+#: includes/controllers/api/KCAppointmentController.php:231
+msgid "Appointment status update failed"
+msgstr "नियुक्ति स्थिति अद्यतन विफल रहा"
+
+#: includes/controllers/api/KCAppointmentController.php:417
+#: includes/controllers/api/KCAppointmentController.php:615
+msgid "Appointment has been updated successfully"
+msgstr "अपॉइंटमेंट सफलतापूर्वक अपडेट कर दिया गया है"
+
+#: includes/controllers/api/KCAppointmentController.php:423
+#: includes/controllers/api/KCAppointmentController.php:627
+msgid "Appointment has been saved successfully"
+msgstr "अपॉइंटमेंट सफलतापूर्वक सहेजा गया है"
+
+#: includes/controllers/api/KCAppointmentController.php:427
+#: includes/controllers/api/KCAppointmentController.php:631
+#: includes/controllers/api/KCAppointmentController.php:867
+msgid "Appointment is not successfully booked."
+msgstr "अपॉइंटमेंट सफलतापूर्वक बुक नहीं किया गया है."
+
+#: includes/controllers/api/KCAppointmentController.php:494
+#: includes/controllers/api/KCAppointmentController.php:759
+msgid "Appointment booked successfully, Please check your email."
+msgstr "अपॉइंटमेंट सफलतापूर्वक बुक हो गया, कृपया अपना ईमेल जांचें।"
+
+#: includes/controllers/api/KCAppointmentController.php:622
+msgid "Appointment Already Booked For This Time Slot."
+msgstr "इस टाइम स्लॉट के लिए अपॉइंटमेंट पहले ही बुक हो चुका है।"
+
+#: includes/controllers/api/KCAppointmentController.php:906
+msgid "Appointment has been deleted successfully"
+msgstr "अपॉइंटमेंट सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCAppointmentController.php:908
+msgid "Appointment delete failed"
+msgstr "अपॉइंटमेंट हटाना विफल रहा"
+
+#: includes/controllers/api/KCAuthController.php:319
+msgid "No user available."
+msgstr "कोई उपयोगकर्ता उपलब्ध नहीं है."
+
+#: includes/controllers/api/KCAuthController.php:325
+msgid "Your Account Delete Successfully"
+msgstr "आपका खाता सफलतापूर्वक हटा दिया गया"
+
+#: includes/controllers/api/KCAuthController.php:327
+msgid "Some Thing Went Wrong"
+msgstr "कुछ गलत हो गया"
+
+#: includes/controllers/api/KCAuthController.php:350
+msgid "Player ID %s Successfully"
+msgstr "प्लेयर आईडी %s सफलतापूर्वक"
+
+#: includes/controllers/api/KCAuthController.php:350
+msgid "Removed"
+msgstr "निकाला गया"
+
+#: includes/controllers/api/KCAuthController.php:350
+msgid "Update"
+msgstr "अद्यतन"
+
+#: includes/controllers/api/KCAuthController.php:354
+msgid "SomeThing Went Wrong"
+msgstr "कुछ गलत हो गया"
+
+#: includes/controllers/api/KCBillController.php:397
+msgid "Bill item has been deleted successfully"
+msgstr "बिल आइटम सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCBillController.php:399
+msgid "Bill item delete failed"
+msgstr "बिल आइटम हटाना विफल रहा"
+
+#: includes/controllers/api/KCCustomFieldController.php:193
+msgid "Field data has been saved succesfully"
+msgstr "फ़ील्ड डेटा सफलतापूर्वक सहेजा गया है"
+
+#: includes/controllers/api/KCCustomFieldController.php:198
+msgid "Field data has been updated succesfully"
+msgstr "फ़ील्ड डेटा सफलतापूर्वक अपडेट कर दिया गया है"
+
+#: includes/controllers/api/KCDoctorController.php:404
+msgid "Doctor has been saved successfully"
+msgstr "डॉक्टर को सफलतापूर्वक बचा लिया गया है"
+
+#: includes/controllers/api/KCDoctorController.php:583
+msgid "Doctor has been deleted successfully"
+msgstr "डॉक्टर को सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCDoctorController.php:585
+#: includes/controllers/api/KCPatientController.php:281
+msgid "Data not found"
+msgstr "डेटा नहीं मिला"
+
+#: includes/controllers/api/KCEncounterController.php:283
+msgid "Patient encounter has been saved successfully"
+msgstr "रोगी मुठभेड़ सफलतापूर्वक सहेजा गया है"
+
+#: includes/controllers/api/KCEncounterController.php:286
+msgid "Patient encounter has been updated successfully"
+msgstr "रोगी मुठभेड़ सफलतापूर्वक अद्यतन कर दी गई है"
+
+#: includes/controllers/api/KCEncounterController.php:363
+msgid "Patient Encounter has been closed"
+msgstr "रोगी मुठभेड़ बंद कर दिया गया है"
+
+#: includes/controllers/api/KCEncounterController.php:363
+msgid "and CheckOut."
+msgstr "और चेकआउट करें।"
+
+#: includes/controllers/api/KCEncounterController.php:366
+msgid "Failed to closed Patient Encounter"
+msgstr "रोगी मुठभेड़ बंद करने में विफल"
+
+#: includes/controllers/api/KCEncounterController.php:407
+msgid "Patient Encounter has been deleted."
+msgstr "रोगी मुठभेड़ हटा दिया गया है."
+
+#: includes/controllers/api/KCEncounterController.php:411
+msgid "Failed to delete Patient Encounter."
+msgstr "मरीज़ मुठभेड़ को हटाने में विफल."
+
+#: includes/controllers/api/KCEncounterController.php:414
+msgid "Patient Encounter not found."
+msgstr "मरीज का एनकाउंटर नहीं मिला."
+
+#: includes/controllers/api/KCKiviController.php:487
+msgid "Profile has been updated succesfully"
+msgstr "प्रोफ़ाइल सफलतापूर्वक अपडेट कर दी गई है"
+
+#: includes/controllers/api/KCKiviController.php:650
+msgid "Telemed status changed."
+msgstr "टेलीमेड स्थिति बदल गई."
+
+#: includes/controllers/api/KCKiviController.php:653
+msgid "Telemed status not changed."
+msgstr "टेलीमेड स्थिति नहीं बदली."
+
+#: includes/controllers/api/KCKiviController.php:692
+msgid "Someone has requested a password reset for the following account:"
+msgstr "किसी ने निम्नलिखित खाते के लिए पासवर्ड रीसेट का अनुरोध किया है:"
+
+#. translators: %s: Site name.
+#: includes/controllers/api/KCKiviController.php:694
+msgid "Site Name: %s"
+msgstr "साइट का नाम: %s"
+
+#. translators: %s: User login.
+#: includes/controllers/api/KCKiviController.php:696
+msgid "Username: %s"
+msgstr "उपयोक्तानाम: %s"
+
+#: includes/controllers/api/KCKiviController.php:697
+msgid "If this was a mistake, ignore this email and nothing will happen."
+msgstr "यदि यह कोई गलती थी, तो इस ईमेल को अनदेखा करें और कुछ नहीं होगा।"
+
+#: includes/controllers/api/KCKiviController.php:698
+msgid "To reset your password, visit the following address:"
+msgstr "अपना पासवर्ड रीसेट करने के लिए, निम्नलिखित पते पर जाएँ:"
+
+#: includes/controllers/api/KCKiviController.php:721
+#: includes/controllers/api/KCKiviController.php:724
+msgid "Password reset link has been sent successfully to your email address."
+msgstr "पासवर्ड रीसेट लिंक आपके ईमेल पते पर सफलतापूर्वक भेज दिया गया है।"
+
+#: includes/controllers/api/KCKiviController.php:727
+msgid "Email not sent"
+msgstr "ईमेल नहीं भेजा गया"
+
+#: includes/controllers/api/KCKiviController.php:731
+msgid "User not found with this email address"
+msgstr "इस ईमेल पते वाला उपयोगकर्ता नहीं मिला"
+
+#: includes/controllers/api/KCKiviController.php:739
+msgid "Language successfully switched"
+msgstr "भाषा सफलतापूर्वक स्विच की गई"
+
+#: includes/controllers/api/KCPatientController.php:75
+#: includes/controllers/api/KCTaxController.php:42
+msgid "Clinic ID"
+msgstr "क्लिनिक आईडी"
+
+#: includes/controllers/api/KCPatientController.php:220
+msgid "Medical history has been updated successfully"
+msgstr "चिकित्सा इतिहास सफलतापूर्वक अद्यतन कर दिया गया है"
+
+#: includes/controllers/api/KCPatientController.php:244
+msgid "Medical history has been deleted successfully"
+msgstr "चिकित्सा इतिहास सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCPatientController.php:246
+msgid "Medical history delete failed"
+msgstr "मेडिकल इतिहास हटाना विफल रहा"
+
+#: includes/controllers/api/KCPatientController.php:279
+msgid "Patient has been deleted successfully"
+msgstr "मरीज़ को सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCPatientController.php:318
+#: includes/controllers/api/KCPatientReportController.php:131
+msgid "Fail To Upload Report."
+msgstr "रिपोर्ट अपलोड करने में विफल."
+
+#: includes/controllers/api/KCPatientReportController.php:39
+#: includes/controllers/api/KCPatientReportController.php:70
+msgid "Report Name For Of the Patients"
+msgstr "मरीजों के लिए रिपोर्ट का नाम"
+
+#: includes/controllers/api/KCPatientReportController.php:147
+msgid "Patient Report Uploaded Successfully"
+msgstr "मरीज़ की रिपोर्ट सफलतापूर्वक अपलोड की गई"
+
+#: includes/controllers/api/KCPatientReportController.php:150
+msgid "Patient Report Already Exist"
+msgstr "मरीज़ की रिपोर्ट पहले से मौजूद है"
+
+#: includes/controllers/api/KCPatientReportController.php:168
+msgid "Unable To Find Patient Report"
+msgstr "मरीज़ की रिपोर्ट ढूंढने में असमर्थ"
+
+#: includes/controllers/api/KCPatientReportController.php:172
+msgid "Your Patient Report Successfully Updated."
+msgstr "आपकी रोगी रिपोर्ट सफलतापूर्वक अपडेट की गई।"
+
+#: includes/controllers/api/KCPatientReportController.php:186
+msgid "Your Patient Report Has Been Deleted."
+msgstr "आपकी रोगी रिपोर्ट हटा दी गई है."
+
+#: includes/controllers/api/KCPatientReportController.php:188
+msgid "No Patient Report Found For Delete It"
+msgstr "इसे हटाने के लिए कोई रोगी रिपोर्ट नहीं मिली"
+
+#: includes/controllers/api/KCPatientReportController.php:204
+msgid "No Patient Report Found"
+msgstr "किसी मरीज की रिपोर्ट नहीं मिली"
+
+#: includes/controllers/api/KCPrescriptionController.php:67
+msgid "Failed To Send Mail"
+msgstr "मेल भेजने में विफल"
+
+#: includes/controllers/api/KCPrescriptionController.php:119
+msgid "Prescription send to successfully"
+msgstr "प्रिस्क्रिप्शन सफलतापूर्वक भेजा गया"
+
+#: includes/controllers/api/KCPrescriptionController.php:225
+msgid "Prescription has been added successfully"
+msgstr "प्रिस्क्रिप्शन सफलतापूर्वक जोड़ दिया गया है"
+
+#: includes/controllers/api/KCPrescriptionController.php:230
+msgid "Prescription has been updated successfully"
+msgstr "प्रिस्क्रिप्शन सफलतापूर्वक अपडेट कर दिया गया है"
+
+#: includes/controllers/api/KCPrescriptionController.php:254
+msgid "Prescription has been deleted successfully"
+msgstr "प्रिस्क्रिप्शन सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCPrescriptionController.php:256
+msgid "Prescription delete failed"
+msgstr "प्रिस्क्रिप्शन हटाना विफल रहा"
+
+#: includes/controllers/api/KCReviewController.php:36
+msgid "Review Rating For Of the Patients"
+msgstr "मरीजों के लिए रेटिंग की समीक्षा करें"
+
+#: includes/controllers/api/KCReviewController.php:42
+msgid "Review Message For Of the Patients"
+msgstr "मरीजों के लिए समीक्षा संदेश"
+
+#: includes/controllers/api/KCReviewController.php:69
+msgid "Review Rating For Of The Docter"
+msgstr "डॉक्टर की समीक्षा रेटिंग"
+
+#: includes/controllers/api/KCReviewController.php:76
+msgid "Review Message For Of The Docter"
+msgstr "डॉक्टर के लिए समीक्षा संदेश"
+
+#: includes/controllers/api/KCReviewController.php:143
+msgid "You Can Only Add One Review For That Particular Docter"
+msgstr "आप उस विशेष डॉक्टर के लिए केवल एक समीक्षा जोड़ सकते हैं"
+
+#: includes/controllers/api/KCReviewController.php:147
+msgid "Thank You For Your Review"
+msgstr "आपकी समीक्षा के लिए धन्यवाद"
+
+#: includes/controllers/api/KCReviewController.php:163
+msgid "Unable To Find Review"
+msgstr "समीक्षा ढूंढने में असमर्थ"
+
+#: includes/controllers/api/KCReviewController.php:169
+msgid "Your Review Successfully Updated."
+msgstr "आपकी समीक्षा सफलतापूर्वक अपडेट की गई."
+
+#: includes/controllers/api/KCReviewController.php:186
+msgid "No Review Found For Delete It"
+msgstr "इसे हटाने के लिए कोई समीक्षा नहीं मिली"
+
+#: includes/controllers/api/KCReviewController.php:192
+msgid "Your Review Has Been Deleted."
+msgstr "आपकी समीक्षा हटा दी गई है."
+
+#: includes/controllers/api/KCReviewController.php:210
+msgid "No Review Found"
+msgstr "कोई समीक्षा नहीं मिली"
+
+#: includes/controllers/api/KCServiceController.php:96
+msgid "Service has been added successfully"
+msgstr "सेवा सफलतापूर्वक जोड़ दी गई है"
+
+#: includes/controllers/api/KCServiceController.php:110
+msgid "Service has been updated successfully"
+msgstr "सेवा सफलतापूर्वक अद्यतन कर दी गई है"
+
+#: includes/controllers/api/KCServiceController.php:214
+msgid " Required Field is Missing from Doctor: %s"
+msgstr " डॉक्टर से आवश्यक फ़ील्ड गायब है: %s"
+
+#: includes/controllers/api/KCServiceController.php:415
+#: includes/controllers/api/KCServiceController.php:418
+#: includes/controllers/api/KCServiceController.php:437
+msgid "Service has been deleted successfully"
+msgstr "सेवा सफलतापूर्वक हटा दी गई है"
+
+#: includes/controllers/api/KCServiceController.php:439
+msgid "Service delete failed"
+msgstr "सेवा हटाना विफल रहा"
+
+#: includes/controllers/api/KCSettingController.php:225
+#: includes/controllers/api/KCSettingController.php:229
+msgid "Doctor"
+msgstr "चिकित्सक"
+
+#: includes/controllers/api/KCSettingController.php:225
+#: includes/controllers/api/KCSettingController.php:229
+msgid "Clinic"
+msgstr "क्लिनिक"
+
+#: includes/controllers/api/KCSettingController.php:237
+msgid "Clinic holiday schedule updated successfully"
+msgstr "क्लिनिक अवकाश कार्यक्रम सफलतापूर्वक अपडेट किया गया"
+
+#: includes/controllers/api/KCSettingController.php:261
+msgid "Clinic holiday deleted successfully"
+msgstr "क्लिनिक की छुट्टी सफलतापूर्वक हटा दी गई"
+
+#: includes/controllers/api/KCSettingController.php:263
+msgid "Clinic holiday delete failed"
+msgstr "क्लिनिक अवकाश हटाना विफल रहा"
+
+#: includes/controllers/api/KCSettingController.php:467
+msgid "Session has been added successfully"
+msgstr "सत्र सफलतापूर्वक जोड़ा गया है"
+
+#: includes/controllers/api/KCSettingController.php:475
+msgid "Session has been updated successfully"
+msgstr "सत्र सफलतापूर्वक अद्यतन कर दिया गया है"
+
+#: includes/controllers/api/KCSettingController.php:532
+msgid "Doctor session has been deleted successfully"
+msgstr "डॉक्टर सत्र सफलतापूर्वक हटा दिया गया है"
+
+#: includes/controllers/api/KCSettingController.php:534
+msgid "Doctor session delete failed"
+msgstr "डॉक्टर सत्र हटाना विफल रहा"
+
+#: includes/controllers/api/KCTaxController.php:36
+msgid "Doctor ID"
+msgstr "डॉक्टर आईडी"
+
+#: includes/controllers/api/KCTaxController.php:49
+msgid "Visit Type"
+msgstr "विज़िट प्रकार"
+
+#: includes/controllers/api/KCTaxController.php:57
+msgid "Service ID from Doctor Service Mapping"
+msgstr "डॉक्टर सर्विस मैपिंग से सर्विस आईडी"
+
+#: includes/controllers/api/KCTaxController.php:62
+msgid "Number Of Quanity"
+msgstr "मात्रा की संख्या"
+
+#: utils/kc_admin_panel_helper.php:5
+msgid "App configuration data has been saved successfully"
+msgstr "ऐप कॉन्फ़िगरेशन डेटा सफलतापूर्वक सहेजा गया है"

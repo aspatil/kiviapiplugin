@@ -1,0 +1,504 @@
+# Copyright (C) 2023 Iqonic
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: kivicare-api 3.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kivicare-api\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-12-26T12:31:20+00:00\n"
+"PO-Revision-Date: 2024-01-16 12:24+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: kivicare-api\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.6.6; wp-6.4.2"
+
+#. Plugin Name of the plugin
+#. Plugin URI of the plugin
+msgid "kivicare-api"
+msgstr "kivicare-api"
+
+#. Description of the plugin
+msgid "Kivicare api mobile plugin"
+msgstr "Kivicare API-Plugin für Mobilgeräte"
+
+#. Author of the plugin
+msgid "Iqonic"
+msgstr "Iqonic"
+
+#. Author URI of the plugin
+msgid "https://iqonic.design"
+msgstr "https://iqonic.design"
+
+#: includes/baseClasses/KCAppModel.php:57
+msgid "Values for IN query must be an array."
+msgstr "Werte für die IN-Abfrage müssen ein Array sein."
+
+#: includes/baseClasses/KCBase.php:193
+#: includes/controllers/api/KCPatientReportController.php:232
+#: includes/controllers/api/KCReviewController.php:233
+#: includes/controllers/api/KCTaxController.php:91
+msgid "Sorry, you are not allowed to make requests."
+msgstr "Leider ist es Ihnen nicht gestattet, Anfragen zu stellen."
+
+#: includes/baseClasses/KCBase.php:224
+msgid "User Authenticate"
+msgstr "Benutzerauthentifizierung"
+
+#: includes/baseClasses/KCBase.php:230
+msgid "Authorization failed"
+msgstr "Autorisation fehlgeschlagen"
+
+#: includes/baseClasses/KCNotification.php:96
+#: includes/baseClasses/KCNotification.php:100
+msgid "Your Appointment Booked"
+msgstr "Ihr Termin gebucht"
+
+#: includes/baseClasses/KCNotification.php:97
+msgid "Your appointment has been scheduled with doctor: %s"
+msgstr "Ihr Termin wurde mit dem Arzt vereinbart: %s"
+
+#: includes/baseClasses/KCNotification.php:101
+msgid "Your appointment has been scheduled with patient: %s"
+msgstr "Ihr Termin wurde mit Patient %s vereinbart"
+
+#: includes/baseClasses/KCNotification.php:116
+msgid "Your Appointment Has Been Cancelled"
+msgstr "Ihr Termin wurde abgesagt"
+
+#: includes/baseClasses/KCNotification.php:117
+msgid "Your appointment has been Cancelled with patient: %s and doctor: %s"
+msgstr "Ihr Termin wurde mit Patient: %s und Arzt: %s abgesagt"
+
+#: includes/baseClasses/KCNotification.php:120
+msgid "Patient Check In to Clinic"
+msgstr "Einchecken des Patienten in die Klinik"
+
+#: includes/baseClasses/KCNotification.php:121
+msgid "Patient %s Check In to Clinic %s"
+msgstr "Patient %s meldet sich in der Klinik %s an"
+
+#: includes/baseClasses/KCNotification.php:124
+msgid "Patient Check Out to Clinic"
+msgstr "Patientencheck in der Klinik"
+
+#: includes/baseClasses/KCNotification.php:125
+msgid "Patient %s Check Out to Clinic %s"
+msgstr "Patient %s kommt zur Klinik %s"
+
+#: includes/controllers/api/KCAppointmentController.php:74
+msgid "Payment Status"
+msgstr "Zahlungsstatus"
+
+#: includes/controllers/api/KCAppointmentController.php:80
+msgid "Appointment ID"
+msgstr "Termin-ID"
+
+#: includes/controllers/api/KCAppointmentController.php:118
+msgid "Payment Successfull"
+msgstr "Zahlung erfolgreich"
+
+#: includes/controllers/api/KCAppointmentController.php:124
+#: includes/controllers/api/KCKiviController.php:741
+#: includes/controllers/api/KCPatientReportController.php:174
+#: includes/controllers/api/KCReviewController.php:149
+#: includes/controllers/api/KCReviewController.php:171
+#: includes/controllers/api/KCReviewController.php:194
+msgid "Something Went Wrong"
+msgstr "Etwas ist schief gelaufen"
+
+#: includes/controllers/api/KCAppointmentController.php:229
+msgid "Appointment status has been updated successfully"
+msgstr "Der Terminstatus wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCAppointmentController.php:231
+msgid "Appointment status update failed"
+msgstr "Die Aktualisierung des Terminstatus ist fehlgeschlagen"
+
+#: includes/controllers/api/KCAppointmentController.php:417
+#: includes/controllers/api/KCAppointmentController.php:615
+msgid "Appointment has been updated successfully"
+msgstr "Der Termin wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCAppointmentController.php:423
+#: includes/controllers/api/KCAppointmentController.php:627
+msgid "Appointment has been saved successfully"
+msgstr "Der Termin wurde erfolgreich gespeichert"
+
+#: includes/controllers/api/KCAppointmentController.php:427
+#: includes/controllers/api/KCAppointmentController.php:631
+#: includes/controllers/api/KCAppointmentController.php:867
+msgid "Appointment is not successfully booked."
+msgstr "Der Termin wurde nicht erfolgreich gebucht."
+
+#: includes/controllers/api/KCAppointmentController.php:494
+#: includes/controllers/api/KCAppointmentController.php:759
+msgid "Appointment booked successfully, Please check your email."
+msgstr "Termin erfolgreich gebucht, bitte überprüfen Sie Ihre E-Mails."
+
+#: includes/controllers/api/KCAppointmentController.php:622
+msgid "Appointment Already Booked For This Time Slot."
+msgstr "Für dieses Zeitfenster ist bereits ein Termin gebucht."
+
+#: includes/controllers/api/KCAppointmentController.php:906
+msgid "Appointment has been deleted successfully"
+msgstr "Der Termin wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCAppointmentController.php:908
+msgid "Appointment delete failed"
+msgstr "Das Löschen des Termins ist fehlgeschlagen"
+
+#: includes/controllers/api/KCAuthController.php:319
+msgid "No user available."
+msgstr "Kein Benutzer verfügbar."
+
+#: includes/controllers/api/KCAuthController.php:325
+msgid "Your Account Delete Successfully"
+msgstr "Ihr Konto wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCAuthController.php:327
+msgid "Some Thing Went Wrong"
+msgstr "Etwas ist schief gelaufen"
+
+#: includes/controllers/api/KCAuthController.php:350
+msgid "Player ID %s Successfully"
+msgstr "Spieler-ID %s Erfolgreich"
+
+#: includes/controllers/api/KCAuthController.php:350
+msgid "Removed"
+msgstr "ENTFERNT"
+
+#: includes/controllers/api/KCAuthController.php:350
+msgid "Update"
+msgstr "Aktualisieren"
+
+#: includes/controllers/api/KCAuthController.php:354
+msgid "SomeThing Went Wrong"
+msgstr "Etwas ist schief gelaufen"
+
+#: includes/controllers/api/KCBillController.php:397
+msgid "Bill item has been deleted successfully"
+msgstr "Rechnungsposten wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCBillController.php:399
+msgid "Bill item delete failed"
+msgstr "Das Löschen des Rechnungspostens ist fehlgeschlagen"
+
+#: includes/controllers/api/KCCustomFieldController.php:193
+msgid "Field data has been saved succesfully"
+msgstr "Felddaten wurden erfolgreich gespeichert"
+
+#: includes/controllers/api/KCCustomFieldController.php:198
+msgid "Field data has been updated succesfully"
+msgstr "Die Felddaten wurden erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCDoctorController.php:404
+msgid "Doctor has been saved successfully"
+msgstr "Der Arzt wurde erfolgreich gespeichert"
+
+#: includes/controllers/api/KCDoctorController.php:583
+msgid "Doctor has been deleted successfully"
+msgstr "Der Arzt wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCDoctorController.php:585
+#: includes/controllers/api/KCPatientController.php:281
+msgid "Data not found"
+msgstr "Daten nicht gefunden"
+
+#: includes/controllers/api/KCEncounterController.php:283
+msgid "Patient encounter has been saved successfully"
+msgstr "Die Patientenbegegnung wurde erfolgreich gespeichert"
+
+#: includes/controllers/api/KCEncounterController.php:286
+msgid "Patient encounter has been updated successfully"
+msgstr "Die Patientenbegegnung wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCEncounterController.php:363
+msgid "Patient Encounter has been closed"
+msgstr "Die Patientenbesprechung wurde geschlossen"
+
+#: includes/controllers/api/KCEncounterController.php:363
+msgid "and CheckOut."
+msgstr "und CheckOut."
+
+#: includes/controllers/api/KCEncounterController.php:366
+msgid "Failed to closed Patient Encounter"
+msgstr "Patientenbegegnung konnte nicht geschlossen werden"
+
+#: includes/controllers/api/KCEncounterController.php:407
+msgid "Patient Encounter has been deleted."
+msgstr "Patientenbegegnung wurde gelöscht."
+
+#: includes/controllers/api/KCEncounterController.php:411
+msgid "Failed to delete Patient Encounter."
+msgstr "Patient Encounter konnte nicht gelöscht werden."
+
+#: includes/controllers/api/KCEncounterController.php:414
+msgid "Patient Encounter not found."
+msgstr "Patientenbegegnung nicht gefunden."
+
+#: includes/controllers/api/KCKiviController.php:487
+msgid "Profile has been updated succesfully"
+msgstr "Das Profil wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCKiviController.php:650
+msgid "Telemed status changed."
+msgstr "Telemed-Status geändert."
+
+#: includes/controllers/api/KCKiviController.php:653
+msgid "Telemed status not changed."
+msgstr "Telemed-Status nicht geändert."
+
+#: includes/controllers/api/KCKiviController.php:692
+msgid "Someone has requested a password reset for the following account:"
+msgstr ""
+"Jemand hat eine Passwortzurücksetzung für das folgende Konto angefordert:"
+
+#. translators: %s: Site name.
+#: includes/controllers/api/KCKiviController.php:694
+msgid "Site Name: %s"
+msgstr "Site-Name: %s"
+
+#. translators: %s: User login.
+#: includes/controllers/api/KCKiviController.php:696
+msgid "Username: %s"
+msgstr "Benutzername: %s"
+
+#: includes/controllers/api/KCKiviController.php:697
+msgid "If this was a mistake, ignore this email and nothing will happen."
+msgstr ""
+"Wenn dies ein Fehler war, ignorieren Sie diese E-Mail und es passiert nichts."
+
+#: includes/controllers/api/KCKiviController.php:698
+msgid "To reset your password, visit the following address:"
+msgstr "Um Ihr Passwort zurückzusetzen, besuchen Sie die folgende Adresse:"
+
+#: includes/controllers/api/KCKiviController.php:721
+#: includes/controllers/api/KCKiviController.php:724
+msgid "Password reset link has been sent successfully to your email address."
+msgstr ""
+"Der Link zum Zurücksetzen des Passworts wurde erfolgreich an Ihre E-Mail-"
+"Adresse gesendet."
+
+#: includes/controllers/api/KCKiviController.php:727
+msgid "Email not sent"
+msgstr "E-Mail nicht gesendet"
+
+#: includes/controllers/api/KCKiviController.php:731
+msgid "User not found with this email address"
+msgstr "Benutzer mit dieser E-Mail-Adresse nicht gefunden"
+
+#: includes/controllers/api/KCKiviController.php:739
+msgid "Language successfully switched"
+msgstr "Die Sprache wurde erfolgreich umgeschaltet"
+
+#: includes/controllers/api/KCPatientController.php:75
+#: includes/controllers/api/KCTaxController.php:42
+msgid "Clinic ID"
+msgstr "Klinik-ID"
+
+#: includes/controllers/api/KCPatientController.php:220
+msgid "Medical history has been updated successfully"
+msgstr "Die Krankengeschichte wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCPatientController.php:244
+msgid "Medical history has been deleted successfully"
+msgstr "Die Krankengeschichte wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCPatientController.php:246
+msgid "Medical history delete failed"
+msgstr "Das Löschen der Krankengeschichte ist fehlgeschlagen"
+
+#: includes/controllers/api/KCPatientController.php:279
+msgid "Patient has been deleted successfully"
+msgstr "Der Patient wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCPatientController.php:318
+#: includes/controllers/api/KCPatientReportController.php:131
+msgid "Fail To Upload Report."
+msgstr "Bericht konnte nicht hochgeladen werden."
+
+#: includes/controllers/api/KCPatientReportController.php:39
+#: includes/controllers/api/KCPatientReportController.php:70
+msgid "Report Name For Of the Patients"
+msgstr "Melden Sie den Namen des Patienten an"
+
+#: includes/controllers/api/KCPatientReportController.php:147
+msgid "Patient Report Uploaded Successfully"
+msgstr "Patientenbericht erfolgreich hochgeladen"
+
+#: includes/controllers/api/KCPatientReportController.php:150
+msgid "Patient Report Already Exist"
+msgstr "Patientenbericht ist bereits vorhanden"
+
+#: includes/controllers/api/KCPatientReportController.php:168
+msgid "Unable To Find Patient Report"
+msgstr "Patientenbericht konnte nicht gefunden werden"
+
+#: includes/controllers/api/KCPatientReportController.php:172
+msgid "Your Patient Report Successfully Updated."
+msgstr "Ihr Patientenbericht wurde erfolgreich aktualisiert."
+
+#: includes/controllers/api/KCPatientReportController.php:186
+msgid "Your Patient Report Has Been Deleted."
+msgstr "Ihr Patientenbericht wurde gelöscht."
+
+#: includes/controllers/api/KCPatientReportController.php:188
+msgid "No Patient Report Found For Delete It"
+msgstr "Kein Patientenbericht zum Löschen gefunden"
+
+#: includes/controllers/api/KCPatientReportController.php:204
+msgid "No Patient Report Found"
+msgstr "Kein Patientenbericht gefunden"
+
+#: includes/controllers/api/KCPrescriptionController.php:67
+msgid "Failed To Send Mail"
+msgstr "E-Mail konnte nicht gesendet werden"
+
+#: includes/controllers/api/KCPrescriptionController.php:119
+msgid "Prescription send to successfully"
+msgstr "Rezept erfolgreich an senden"
+
+#: includes/controllers/api/KCPrescriptionController.php:225
+msgid "Prescription has been added successfully"
+msgstr "Das Rezept wurde erfolgreich hinzugefügt"
+
+#: includes/controllers/api/KCPrescriptionController.php:230
+msgid "Prescription has been updated successfully"
+msgstr "Das Rezept wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCPrescriptionController.php:254
+msgid "Prescription has been deleted successfully"
+msgstr "Das Rezept wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCPrescriptionController.php:256
+msgid "Prescription delete failed"
+msgstr "Das Löschen des Rezepts ist fehlgeschlagen"
+
+#: includes/controllers/api/KCReviewController.php:36
+msgid "Review Rating For Of the Patients"
+msgstr "Bewertungsbewertung für der Patienten"
+
+#: includes/controllers/api/KCReviewController.php:42
+msgid "Review Message For Of the Patients"
+msgstr "Überprüfen Sie die Nachricht für die Patienten"
+
+#: includes/controllers/api/KCReviewController.php:69
+msgid "Review Rating For Of The Docter"
+msgstr "Bewertungsbewertung für Of The Docter"
+
+#: includes/controllers/api/KCReviewController.php:76
+msgid "Review Message For Of The Docter"
+msgstr "Rezensionsnachricht für Of The Docter"
+
+#: includes/controllers/api/KCReviewController.php:143
+msgid "You Can Only Add One Review For That Particular Docter"
+msgstr "Sie können nur eine Bewertung für diesen bestimmten Arzt hinzufügen"
+
+#: includes/controllers/api/KCReviewController.php:147
+msgid "Thank You For Your Review"
+msgstr "Vielen Dank für Ihre Bewertung"
+
+#: includes/controllers/api/KCReviewController.php:163
+msgid "Unable To Find Review"
+msgstr "Bewertung konnte nicht gefunden werden"
+
+#: includes/controllers/api/KCReviewController.php:169
+msgid "Your Review Successfully Updated."
+msgstr "Ihre Bewertung wurde erfolgreich aktualisiert."
+
+#: includes/controllers/api/KCReviewController.php:186
+msgid "No Review Found For Delete It"
+msgstr "Keine Bewertung zum Löschen gefunden"
+
+#: includes/controllers/api/KCReviewController.php:192
+msgid "Your Review Has Been Deleted."
+msgstr "Ihre Bewertung wurde gelöscht."
+
+#: includes/controllers/api/KCReviewController.php:210
+msgid "No Review Found"
+msgstr "Keine Bewertung gefunden"
+
+#: includes/controllers/api/KCServiceController.php:96
+msgid "Service has been added successfully"
+msgstr "Der Dienst wurde erfolgreich hinzugefügt"
+
+#: includes/controllers/api/KCServiceController.php:110
+msgid "Service has been updated successfully"
+msgstr "Der Dienst wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCServiceController.php:214
+msgid " Required Field is Missing from Doctor: %s"
+msgstr " Erforderliches Feld fehlt bei Arzt: %s"
+
+#: includes/controllers/api/KCServiceController.php:415
+#: includes/controllers/api/KCServiceController.php:418
+#: includes/controllers/api/KCServiceController.php:437
+msgid "Service has been deleted successfully"
+msgstr "Der Dienst wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCServiceController.php:439
+msgid "Service delete failed"
+msgstr "Das Löschen des Dienstes ist fehlgeschlagen"
+
+#: includes/controllers/api/KCSettingController.php:225
+#: includes/controllers/api/KCSettingController.php:229
+msgid "Doctor"
+msgstr "Arzt"
+
+#: includes/controllers/api/KCSettingController.php:225
+#: includes/controllers/api/KCSettingController.php:229
+msgid "Clinic"
+msgstr "Klinik"
+
+#: includes/controllers/api/KCSettingController.php:237
+msgid "Clinic holiday schedule updated successfully"
+msgstr "Der Urlaubsplan der Klinik wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCSettingController.php:261
+msgid "Clinic holiday deleted successfully"
+msgstr "Klinikurlaub erfolgreich gelöscht"
+
+#: includes/controllers/api/KCSettingController.php:263
+msgid "Clinic holiday delete failed"
+msgstr "Das Löschen des Klinikurlaubs ist fehlgeschlagen"
+
+#: includes/controllers/api/KCSettingController.php:467
+msgid "Session has been added successfully"
+msgstr "Sitzung wurde erfolgreich hinzugefügt"
+
+#: includes/controllers/api/KCSettingController.php:475
+msgid "Session has been updated successfully"
+msgstr "Die Sitzung wurde erfolgreich aktualisiert"
+
+#: includes/controllers/api/KCSettingController.php:532
+msgid "Doctor session has been deleted successfully"
+msgstr "Die Arztsitzung wurde erfolgreich gelöscht"
+
+#: includes/controllers/api/KCSettingController.php:534
+msgid "Doctor session delete failed"
+msgstr "Das Löschen der Arztsitzung ist fehlgeschlagen"
+
+#: includes/controllers/api/KCTaxController.php:36
+msgid "Doctor ID"
+msgstr "Arztausweis"
+
+#: includes/controllers/api/KCTaxController.php:49
+msgid "Visit Type"
+msgstr "Besuchstyp"
+
+#: includes/controllers/api/KCTaxController.php:57
+msgid "Service ID from Doctor Service Mapping"
+msgstr "Service-ID aus Doctor Service Mapping"
+
+#: includes/controllers/api/KCTaxController.php:62
+msgid "Number Of Quanity"
+msgstr "Anzahl der Mengen"
+
+#: utils/kc_admin_panel_helper.php:5
+msgid "App configuration data has been saved successfully"
+msgstr "Die App-Konfigurationsdaten wurden erfolgreich gespeichert"
