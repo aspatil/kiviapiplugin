@@ -219,7 +219,7 @@ class KCHeathiansBookingController extends KCBase
 
     public function getHealthiansBaseUrl()
     {
-        $default_healthians_base_url = 'https://t25crm.healthians.co.in/api/miror/';
+        $default_healthians_base_url = 'https://int19870.healthians.com/api/miror/';
 
         try {
             $healthians_api_config = get_option(KIVI_CARE_PREFIX . 'healthians_api_config');
@@ -1528,7 +1528,7 @@ class KCHeathiansBookingController extends KCBase
             'payment_status' => 'unpaid'
         ];
 
-        // create booking
+        /* // create booking
         $result = $this->createBookingAPI($access_token, $postFields, $checksum, $patient_id, $test_name_list, $formattedDateTime, $payment_data, $prescriptionLab, $cart_booking);
 
         $response = $result['response'];
@@ -1628,10 +1628,12 @@ class KCHeathiansBookingController extends KCBase
                 }
             }
         }
+        */
 
-        /* switch($payment_mode){
+        $booking_id = $this->generateRandomString(6);
+        switch($payment_mode){
             case 'paymentWoocommerce':
-                $woocommerce_response  = kcWoocommerceRedirect('00000000000000', $data1);
+                $woocommerce_response  = kcWoocommerceRedirect($booking_id, $data1);
                 if(isset($woocommerce_response['status']) && $woocommerce_response['status']) {
                     if(!empty($woocommerce_response['woocommerce_cart_data'])) {
                         wp_send_json($woocommerce_response);
@@ -1640,7 +1642,7 @@ class KCHeathiansBookingController extends KCBase
                 break;
             case 'paymentRazorpay':
                 //
-                $booking_id = 1387687259708;
+                // $booking_id = 1387687259708;
                 //
                 $request_data['appointment_id'] = $booking_id;
                 $request_data['page'] = 'dashboard';
@@ -1659,78 +1661,78 @@ class KCHeathiansBookingController extends KCBase
                         'error_message' => is_array($razorpay_response) && !empty($razorpay_response['message']) ? $razorpay_response['message'] : '']);
                 }
                 break;
-            case 'paymentOffline':
-                $payment_data = [
-                    'payment_mode' => $payment_mode,
-                    'payment_amount' => $discounted_price,
-                    'payment_status' => 'paid'
-                ];
-                $result = $this->createBookingAPI($access_token, $postFields, $checksum, $patient_id, $test_name, $formattedDateTime, $payment_data);
+            // case 'paymentOffline':
+            //     $payment_data = [
+            //         'payment_mode' => $payment_mode,
+            //         'payment_amount' => $discounted_price,
+            //         'payment_status' => 'paid'
+            //     ];
+            //     $result = $this->createBookingAPI($access_token, $postFields, $checksum, $patient_id, $test_name, $formattedDateTime, $payment_data);
 
-                $response = $result['response'];
-                $responseArray = json_decode($response, true);
+            //     $response = $result['response'];
+            //     $responseArray = json_decode($response, true);
 
-                // Check if the token has expired
-                if (isset($responseArray['error']) && $responseArray['error'] === 'Token Expired' && $responseArray['code'] == '403') {
-                    // Fetch a new access token
-                    $new_access_token = $this->kcGetAccessToken();
+            //     // Check if the token has expired
+            //     if (isset($responseArray['error']) && $responseArray['error'] === 'Token Expired' && $responseArray['code'] == '403') {
+            //         // Fetch a new access token
+            //         $new_access_token = $this->kcGetAccessToken();
 
-                    if ($new_access_token !== false) {
-                        update_user_meta($patient_id, 'access_token', $new_access_token);
-                        // Retry fetching partner products with the new token
-                        $result = $this->createBookingAPI($new_access_token, $postFields, $checksum, $patient_id, $test_name, $formattedDateTime, $payment_data);
-                        $response = $result['response'];
-                        $responseArray = json_decode($response, true);
-                    } else {
-                        // Handle the case where fetching a new access token fails
-                        wp_send_json([
-                            'status'  => false,
-                            'message' => esc_html__('Failed to refresh access token', 'kivicare-api'),
-                        ]);
-                    }
-                }
+            //         if ($new_access_token !== false) {
+            //             update_user_meta($patient_id, 'access_token', $new_access_token);
+            //             // Retry fetching partner products with the new token
+            //             $result = $this->createBookingAPI($new_access_token, $postFields, $checksum, $patient_id, $test_name, $formattedDateTime, $payment_data);
+            //             $response = $result['response'];
+            //             $responseArray = json_decode($response, true);
+            //         } else {
+            //             // Handle the case where fetching a new access token fails
+            //             wp_send_json([
+            //                 'status'  => false,
+            //                 'message' => esc_html__('Failed to refresh access token', 'kivicare-api'),
+            //             ]);
+            //         }
+            //     }
 
-                if(($responseArray['status'] === false)){
+            //     if(($responseArray['status'] === false)){
 
-                    if($responseArray['resCode'] ==='RES0032'){
-                        wp_send_json([
-                            'status'  => false,
-                            'message' => $responseArray['message']
-                        ]);
-                    }else if(isset($responseArray['message']) && (isset($responseArray['data']))){
-                        $messageArray = array_values($responseArray['data']);
-                        $message = implode(', ', $messageArray);
+            //         if($responseArray['resCode'] ==='RES0032'){
+            //             wp_send_json([
+            //                 'status'  => false,
+            //                 'message' => $responseArray['message']
+            //             ]);
+            //         }else if(isset($responseArray['message']) && (isset($responseArray['data']))){
+            //             $messageArray = array_values($responseArray['data']);
+            //             $message = implode(', ', $messageArray);
             
-                        wp_send_json([
-                            'status'  => false,
-                            'message' => $message
-                        ]);
-                    }else{
-                        wp_send_json([
-                            'status'  => false,
-                            'message' => $responseArray['message']
-                        ]);
-                    }
+            //             wp_send_json([
+            //                 'status'  => false,
+            //                 'message' => $message
+            //             ]);
+            //         }else{
+            //             wp_send_json([
+            //                 'status'  => false,
+            //                 'message' => $responseArray['message']
+            //             ]);
+            //         }
                     
-                }else if($responseArray['resCode'] ==='RES0003'){
-                    wp_send_json([
-                        'status'  => false,
-                        'message' => $responseArray['message']
-                    ]);
-                }else if($responseArray['resCode'] ==='RES0002'){
-                    wp_send_json([
-                        'status'  => false,
-                        'message' => $responseArray['message']
-                    ]);
-                }else{
-                    wp_send_json([
-                        'status'  => true,
-                        'message' => esc_html__('Order Created', 'kivicare-api'),
-                        'data'    => $responseArray,
-                    ]);
-                }
-                break;
-        } */
+            //     }else if($responseArray['resCode'] ==='RES0003'){
+            //         wp_send_json([
+            //             'status'  => false,
+            //             'message' => $responseArray['message']
+            //         ]);
+            //     }else if($responseArray['resCode'] ==='RES0002'){
+            //         wp_send_json([
+            //             'status'  => false,
+            //             'message' => $responseArray['message']
+            //         ]);
+            //     }else{
+            //         wp_send_json([
+            //             'status'  => true,
+            //             'message' => esc_html__('Order Created', 'kivicare-api'),
+            //             'data'    => $responseArray,
+            //         ]);
+            //     }
+            //     break;
+        }
 
         /* // create booking
         $result = $this->createBookingAPI($access_token, $postFields, $checksum, $patient_id, $test_name, $formattedDateTime, $payment_data);
@@ -2052,6 +2054,8 @@ class KCHeathiansBookingController extends KCBase
                 "zipcode" => $zipcode,
                 "product_type" => "profile",
                 "test_type" => "pathology"
+// 				"limit"=>"40"
+				
             ]),
             CURLOPT_HTTPHEADER => array(
                 'Authorization: Bearer ' . $access_token,
