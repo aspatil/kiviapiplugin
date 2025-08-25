@@ -1528,7 +1528,7 @@ class KCHeathiansBookingController extends KCBase
             'payment_status' => 'unpaid'
         ];
 
-        /* // create booking
+        // create booking
         $result = $this->createBookingAPI($access_token, $postFields, $checksum, $patient_id, $test_name_list, $formattedDateTime, $payment_data, $prescriptionLab, $cart_booking);
 
         $response = $result['response'];
@@ -1628,7 +1628,8 @@ class KCHeathiansBookingController extends KCBase
                 }
             }
         }
-        */
+        
+		/*
 
         $booking_id = $this->generateRandomString(6);
         switch($payment_mode){
@@ -1977,6 +1978,28 @@ class KCHeathiansBookingController extends KCBase
         
         $response = $result['response'];
         $responseArray = json_decode($response, true);
+
+        $lab_pricing = $wpdb->prefix . 'lab_pricing';
+
+        foreach ($responseArray['data'] as $key => $val) {
+            $product_type_id = $val['product_type_id'];
+            $query1 = $wpdb->prepare("SELECT price FROM {$lab_pricing} WHERE product_type_id = %s", $product_type_id);
+            $editAdminPricingList = $wpdb->get_row($query1);
+            
+            // Check if a result is returned and update the price
+            if (!empty($editAdminPricingList)) {
+                $responseArray['data'][$key]['price'] = $editAdminPricingList->price; // Access the first row and its price property
+            } else {
+                // $responseArray['data'][$key]['price'] = null; // Or set a default value if no matching record is found
+                error_log('Test price must not be Zero done for patient lab booking. Patient id '. $patient_id);
+                wp_send_json([
+                    'status'  => false,
+                    'message' => esc_html__('Test price must not be Zero', 'kivicare-api'),
+                ]);
+            }
+        }
+        
+        
 
         // Check if the token has expired
         if (isset($responseArray['error']) && $responseArray['error'] === 'Token Expired' && $responseArray['code'] == '403') {
